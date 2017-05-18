@@ -1,7 +1,7 @@
 Report
 --------------------
-> 2017.05.12 **Shell**  :: 빌드 :: Shell과 crontab을 이용하여 주기적 수행 완료
-> 2017.05.10 **Shell**  :: 빌드 :: Scrapy와 MapReduce를 자동 수행할 Shell Code 제작
+> 2017.05.12 **Shell**  :: 빌드 :: Shell과 crontab을 이용하여 주기적 수행 완료<p>
+> 2017.05.10 **Shell**  :: 빌드 :: Scrapy와 MapReduce를 자동 수행할 Shell Code 제작<p>
 > 2017.05.08 **Scrapy** :: 빌드 :: MapReduce 처리용 코드 임시 구현 완료<p>
 > 2017.05.08 **Scrapy** :: 빌드 :: 'BookSpider.py', 'DaeguLibSpider.py' 통합<p>
 > 2017.05.07 **Scrapy** :: 빌드 :: column '도서 수', '대출 건수' 추가.<p>
