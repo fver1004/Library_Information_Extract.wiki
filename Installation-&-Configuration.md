@@ -54,4 +54,4 @@ How to Configuration?
 export SCRAPY_HOME=프로젝트 경로  
 ![set path_scrapy](http://i.imgur.com/oGMlnr2.png)    
 
-PAHT 설정을 한 후 run.sh를 통해 Scrapy 및 Map-Reduce를 통한 분석이 가능합니다.
+PAHT 설정을 한 후 autoscrapy.sh를 통해 Scrapy 및 Map-Reduce를 통한 분석이 가능합니다.
