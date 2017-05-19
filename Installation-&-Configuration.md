@@ -33,14 +33,15 @@ Hadoop Install
 > - $wget Hadoop_Archive_Address 
 > - $tar xvf hadoop-2.7.3src.tar.gz 
 2. $vi ~/.bashrc를 통해 환경변수 설정 
-> - export PAHT=$PAHT:~/hadoop/bin 
-3. $vi ~/.bashrc를 통해 $HADOOP_HOME 설정 
-> - export HADOOP_HOME=~/hadoop 
-4. 수정된 내용 반영 
+> - export PAHT=$PAHT:~/hadoop/bin
+> - export HADOOP_HOME=~/hadoop   
+![set PATH](http://i.imgur.com/7w7ru2c.png)  
+3. 수정된 내용 반영 
 > -$source ~/.bashrc 
-5. 정상 설치 확인 
+4. 정상 설치 확인 
 > - $hadoop 
-> - hadoop 명령을 실행하였을 때 사용가능한 명령어 들이 출력된다면 기본적인 설치가 완료된것임. 
+> - hadoop 명령을 실행하였을 때 사용가능한 명령어 들이 출력된다면 기본적인 설치가 완료된것임.  
+![hadoop](http://i.imgur.com/u7hZ6oO.png)  
 
 Hadoop은 단일모드와 완전분산모드로 설치 방법이 나뉘게 됩니다. 따라서 설치하고자 하는 환경에 맞게 [Cloudera Hadoop Tutorial](https://www.cloudera.com/developers/get-started-with-hadoop-tutorial.html)을 참조하여 설정값을 변경하면 됩니다.
 
@@ -51,5 +52,6 @@ How to Configuration?
 **HADOOP_HOOME**의 경우 HADOOP 설치 과정에서 설정하였으므로 **SCRAPY_HOME**을 설정합니다.  
 > - $vi ~/.bashrc  
 export SCRAPY_HOME=프로젝트 경로  
+![set path_scrapy])http://i.imgur.com/oGMlnr2.png)    
 
 PAHT 설정을 한 후 run.sh를 통해 Scrapy 및 Map-Reduce를 통한 분석이 가능합니다.
