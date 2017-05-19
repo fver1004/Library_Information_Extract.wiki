@@ -3,7 +3,7 @@ How to install?
 
 
 Scrapy와 Hadoop의 Map-Reduce를 사용하기 위한 구성 환경으로는 **Ubuntu 16.0.4 LTS**를 사용하였습니다.
-**사용하는 os**에 따라 <i class="icon-cog"></i>설치 방법이 다소 상이 할 수 있습니다! 
+사용하는 **운영체제**나 **환경**에 따라 설치 방법이 다소 상이 할 수 있습니다! 
 
 ----------
 
@@ -52,6 +52,6 @@ How to Configuration?
 **HADOOP_HOOME**의 경우 HADOOP 설치 과정에서 설정하였으므로 **SCRAPY_HOME**을 설정합니다.  
 > - $vi ~/.bashrc  
 export SCRAPY_HOME=프로젝트 경로  
-![set path_scrapy])http://i.imgur.com/oGMlnr2.png)    
+![set path_scrapy](http://i.imgur.com/oGMlnr2.png)    
 
 PAHT 설정을 한 후 run.sh를 통해 Scrapy 및 Map-Reduce를 통한 분석이 가능합니다.
