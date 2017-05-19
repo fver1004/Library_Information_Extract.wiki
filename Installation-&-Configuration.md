@@ -44,3 +44,14 @@ Hadoop Install
 > - $hadoop 
 > - hadoop 명령을 실행하였을 때 사용가능한 명령어 들이 출력된다면 기본적인 설치가 완료된것임. 
 
+Hadoop은 단일모드와 완전분산모드로 설치 방법이 나뉘게 됩니다. 따라서 설치하고자 하는 환경에 맞게 [Cloudera Hadoop Tutorial](https://www.cloudera.com/developers/get-started-with-hadoop-tutorial.html)을 참조하여 설정값을 변경하면 됩니다.
+
+How to Configuration?
+-------------------
+
+프로젝트를 다운 받은 후 **SCRAPY_HOME**, **HADOOP_HOOME**의 PATH를 설정하여 줍니다.  
+**HADOOP_HOOME**의 경우 HADOOP 설치 과정에서 설정하였으므로 **SCRAPY_HOME**을 설정합니다.  
+> - $vi ~/.bashrc  
+export SCRAPY_HOME=프로젝트 경로  
+
+PAHT 설정을 한 후 run.sh를 통해 Scrapy 및 Map-Reduce를 통한 분석이 가능합니다.
