@@ -17,11 +17,9 @@ Scrapy는 Web Crawling 기능을 제공하는 오픈소스로, 다양한 tutoria
 > **설치 명령어:**
 
 > - sudo apt-get install python-pip  
-![sudo apt-get install python-pip](https://blog.linoxide.com/wp-content/uploads/2014/11/f1.png)  
-> - sudo apt-get install python-dev  
-![sudo apt-get install python-dev](https://blog.linoxide.com/wp-content/uploads/2014/11/f2.png)  
-> - sudo pip install   
-![sudo pip install](https://blog.linoxide.com/wp-content/uploads/2014/11/f3.png)  
+![sudo apt-get install python-pip](http://i.imgur.com/dLE7oRm.png)  
+> - pip install scrapy  
+![pip install scrapy](http://i.imgur.com/JbATVhY.png)  
 
 Hadoop Install
 -------------------
