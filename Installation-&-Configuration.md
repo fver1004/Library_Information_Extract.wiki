@@ -21,15 +21,15 @@ Hadoop Install
 
 > **설치 명령어:**
 
-> - Homedirectory에서 작업하는 것을 권장함.
-> - wget Hadoop_Archive_Address
-> - tar xvf hadoop-2.7.3src.tar.gz
-> - vi ~/.bashrc를 통해 환경변수 설정
->  -  export PAHT=$PAHT:~/hadoop/bin
-> - vi ~/.bashrc를 통해 $HADOOP_HOME 설정
->  - export HADOOP_HOME=~/hadoop
-> - source ~/.bashrc를 통해 수정된 내용 반영
-> - hadoop
->  - hadoop 명령을 실행하였을 때 사용가능한 명령어 들이 출력된다면 기본적인 설치가 완료된것임. 
+> Homedirectory에서 작업하는 것을 권장함.
+> - $wget Hadoop_Archive_Address
+> - $tar xvf hadoop-2.7.3src.tar.gz
+> - $vi ~/.bashrc를 통해 환경변수 설정
+> --  export PAHT=$PAHT:~/hadoop/bin
+> - $vi ~/.bashrc를 통해 $HADOOP_HOME 설정
+> -- export HADOOP_HOME=~/hadoop
+> - $source ~/.bashrc를 통해 수정된 내용 반영
+> - $hadoop
+> -- hadoop 명령을 실행하였을 때 사용가능한 명령어 들이 출력된다면 기본적인 설치가 완료된것임. 
 
 [1] : https://archive.apache.org/dist/hadoop/common/
