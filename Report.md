@@ -1,5 +1,6 @@
 Report
 --------------------
+> 2017.05.21 **Shell**  :: 빌드 :: [Shell 주기적 수행 구현 완료](https://github.com/fver1004/scrapyTest/commit/8ad27057e8bfacd627e319b6cd3a1be74f1b514b)<P>
 > 2017.05.21 **MapReduce** :: 수정 :: [정규표현식 + 단어로 패턴 검색](https://github.com/fver1004/scrapyTest/commit/d470d3ce9ae90aee2f492b0b338fa5eec4a2f3eb)<p>
 > 2017.05.19 **MapReduce** :: 수정 :: 형태소 분석 오픈소스 안쓰고 저장된 단어로 연산<p>
 > 2017.05.19 **MapReduce** :: 빌드 :: 형태소 분석을 위한 MapReduce 임시 구현<p>
