@@ -1,4 +1,4 @@
-How to install?
+Installation
 ===================
 
 
@@ -8,7 +8,7 @@ Scrapy와 Hadoop의 Map-Reduce를 사용하기 위한 구성 환경으로는 **U
 ----------
 
 
-Scrapy Install
+Install Scrapy
 -------------
 
 Scrapy는 Web Crawling 기능을 제공하는 오픈소스로, 다양한 tutorial을 찾아 볼 수 있습니다.
@@ -21,7 +21,7 @@ Scrapy는 Web Crawling 기능을 제공하는 오픈소스로, 다양한 tutoria
 > - pip install scrapy  
 ![pip install scrapy](http://i.imgur.com/JbATVhY.png)  
 
-Hadoop Install
+Install Hadoop
 -------------------
 
 이 프로젝트에서는 **Hadoop 2.7.3**을 이용하였습니다. 분산모드로 설치 되어 단일모드 사용시 다소설치 방법이 상이 할 수 있습니다. Hadoop은 [apache archive](https://archive.apache.org/dist/hadoop/common/)에서 다운로드 할 수 있습니다.
@@ -45,7 +45,7 @@ Hadoop Install
 
 Hadoop은 단일모드와 완전분산모드로 설치 방법이 나뉘게 됩니다. 따라서 설치하고자 하는 환경에 맞게 [Cloudera Hadoop Tutorial](https://www.cloudera.com/developers/get-started-with-hadoop-tutorial.html)을 참조하여 설정값을 변경하면 됩니다.
 
-How to Configuration?
+Configuration
 -------------------
 
 프로젝트를 다운 받은 후 **SCRAPY_HOME**, **HADOOP_HOOME**의 PATH를 설정하여 줍니다.  
@@ -54,4 +54,4 @@ How to Configuration?
 export SCRAPY_HOME=프로젝트 경로  
 ![set path_scrapy](http://i.imgur.com/oGMlnr2.png)    
 
-PAHT 설정을 한 후 autoscrapy.sh를 통해 Scrapy 및 Map-Reduce를 통한 분석이 가능합니다.
+PATH 설정을 한 후 autoscrapy.sh를 통해 Scrapy 및 Map-Reduce를 통한 분석이 가능합니다.
