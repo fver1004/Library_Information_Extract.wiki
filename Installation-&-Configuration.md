@@ -57,3 +57,4 @@ export SCRAPY_HOME=프로젝트 경로
 PATH 설정을 한 후 autoscrapy.sh를 통해 Scrapy 및 Map-Reduce를 통한 분석이 가능합니다.
 
 [파일 다운로드](https://github.com/fver1004/Library_Information_Extract/releases)
+dic.txt 파일은 hdfs 내 최상위 경로에 넣으면 됩니다.
